@@ -1,0 +1,208 @@
+[
+    {
+        "company_name": "Postman",
+        "website": "https://postman.com",
+        "description": "Postman is an API platform that simplifies each step of the API lifecycle, offering tools for API discovery, testing, mocking, monitoring, CI integration, performance testing, and partner API management.",
+        "industry": "API Management & Development Software",
+        "location": "San Francisco (HQ), Bangalore, Tokyo",
+        "services": "API lifecycle management, API discovery, API testing, API mocking, API monitoring, CI integration, Performance testing, Partner API management, Postman Agent Stack",
+        "target_audience": [
+            "Developers",
+            "API owners",
+            "Platform leaders",
+            "Coding agents",
+            "QA teams"
+        ],
+        "contact_emails": [
+            "info@postman.com",
+            "info-jp@postman.com",
+            "help@postman.com"
+        ],
+        "email_details": [
+            {
+                "email": "info@postman.com",
+                "category": "General",
+                "source_url": "https://postman.com/company/about-postman"
+            },
+            {
+                "email": "info-jp@postman.com",
+                "category": "General",
+                "source_url": "https://postman.com/company/about-postman"
+            },
+            {
+                "email": "help@postman.com",
+                "category": "Support",
+                "source_url": "https://www.postman.com/company/contact-sales"
+            }
+        ],
+        "team_members": [
+            {
+                "name": "Abhinav Asthana",
+                "role": "CEO and co-founder",
+                "linkedin": null,
+                "source_url": "https://postman.com/company/about-postman",
+                "evidence": "Abhinav Asthana, Postman's CEO and co-founder, set out to create a tool that would simplify the API testing process."
+            },
+            {
+                "name": "Ankit Sobti",
+                "role": "Co-founder",
+                "linkedin": null,
+                "source_url": "https://postman.com/company/about-postman",
+                "evidence": "Ankit Sobti, and Abhijit Kane, to help him create Postman, Inc."
+            },
+            {
+                "name": "Abhijit Kane",
+                "role": "Co-founder",
+                "linkedin": null,
+                "source_url": "https://postman.com/company/about-postman",
+                "evidence": "Ankit Sobti, and Abhijit Kane, to help him create Postman, Inc."
+            }
+        ],
+        "evidence_urls": [
+            "https://postman.com",
+            "https://postman.com/company/about-postman",
+            "https://www.postman.com/company/contact-sales",
+            "https://postman.com/company/contact-us",
+            "https://postman.com/solutions/partner-api-management",
+            "https://postman.com/solutions/api-lifecycle-management"
+        ],
+        "confidence_score": 0.95,
+        "lead_score": 90,
+        "lead_quality": "High Potential",
+        "source_url": "https://postman.com",
+        "score_breakdown": {
+            "company_information": 25,
+            "contact_information": 20,
+            "industry_and_audience": 20,
+            "team_information": 10,
+            "supporting_evidence": 15
+        }
+    },
+    {
+        "company_name": "Supabase",
+        "website": "https://supabase.com",
+        "description": "Supabase is a Postgres development platform that provides production-grade backend services including a Postgres database, authentication, instant APIs, real-time data synchronization, edge functions, storage, and vector embeddings.",
+        "industry": "Cloud Computing / Database / Developer Tools",
+        "location": null,
+        "services": "Postgres Database, Authentication, Edge Functions, Storage, Realtime Data, Vector embeddings / AI integration, Data APIs",
+        "target_audience": [
+            "Developers",
+            "Startups",
+            "Enterprises",
+            "AI builders",
+            "Innovation teams"
+        ],
+        "contact_emails": [
+            "cameron@gmail.com",
+            "user@example.com",
+            "express@4.18.2",
+            "legal@supabase.com",
+            "privacy@supabase.com",
+            "abuse@supabase.com",
+            "security@supabase.com",
+            "help-events@supabase.com"
+        ],
+        "email_details": [
+            {
+                "email": "cameron@gmail.com",
+                "category": "Other",
+                "source_url": "https://supabase.com/auth"
+            },
+            {
+                "email": "user@example.com",
+                "category": "Other",
+                "source_url": "https://supabase.com/auth"
+            },
+            {
+                "email": "express@4.18.2",
+                "category": "Other",
+                "source_url": "https://supabase.com/solutions/innovation-teams"
+            },
+            {
+                "email": "legal@supabase.com",
+                "category": "Legal",
+                "source_url": "https://supabase.com/contact-us"
+            },
+            {
+                "email": "privacy@supabase.com",
+                "category": "Legal",
+                "source_url": "https://supabase.com/contact-us"
+            },
+            {
+                "email": "abuse@supabase.com",
+                "category": "Support",
+                "source_url": "https://supabase.com/contact-us"
+            },
+            {
+                "email": "security@supabase.com",
+                "category": "Security",
+                "source_url": "https://supabase.com/contact-us"
+            },
+            {
+                "email": "help-events@supabase.com",
+                "category": "Support",
+                "source_url": "https://supabase.com/contact-us"
+            }
+        ],
+        "team_members": [
+            {
+                "name": "Tracy Lane",
+                "role": "General Counsel",
+                "linkedin": null,
+                "source_url": "https://supabase.com/contact-us",
+                "evidence": "Tracy Lane, General Counsel of Supabase, Inc., serves in that role."
+            }
+        ],
+        "evidence_urls": [
+            "https://supabase.com",
+            "https://supabase.com/auth",
+            "https://supabase.com/contact/sales",
+            "https://supabase.com/solutions/innovation-teams",
+            "https://supabase.com/company",
+            "https://supabase.com/contact-us"
+        ],
+        "confidence_score": 0.95,
+        "lead_score": 90,
+        "lead_quality": "High Potential",
+        "source_url": "https://supabase.com",
+        "score_breakdown": {
+            "company_information": 25,
+            "contact_information": 20,
+            "industry_and_audience": 20,
+            "team_information": 10,
+            "supporting_evidence": 15
+        }
+    },
+    {
+        "company_name": "Vapi",
+        "website": "https://vapi.ai",
+        "description": "A platform for developers to build, test, and deploy advanced voice AI agents and conversational voice AI with enterprise-grade infrastructure.",
+        "industry": "Artificial Intelligence",
+        "location": null,
+        "services": "Voice AI agent building, testing, and deployment, Conversational voice AI infrastructure, Real-time monitoring and orchestration, Enterprise voice infrastructure with Vapi Scale",
+        "target_audience": [
+            "Developers",
+            "Scaling teams in production",
+            "Enterprise organizations"
+        ],
+        "contact_emails": [],
+        "email_details": [],
+        "team_members": [],
+        "evidence_urls": [
+            "https://vapi.ai",
+            "https://vapi.ai/sales",
+            "https://vapi.ai/pricing"
+        ],
+        "confidence_score": 0.9,
+        "lead_score": 60,
+        "lead_quality": "Medium Potential",
+        "source_url": "https://vapi.ai",
+        "score_breakdown": {
+            "company_information": 25,
+            "contact_information": 0,
+            "industry_and_audience": 20,
+            "team_information": 0,
+            "supporting_evidence": 15
+        }
+    }
+]

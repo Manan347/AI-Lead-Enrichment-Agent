@@ -1,0 +1,12 @@
+
+playwright
+beautifulsoup4
+pydantic
+python-dotenv
+requests
+google-genai
+
+# Existing dashboard dependencies
+streamlit
+plotly
+pandas
